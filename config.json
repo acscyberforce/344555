@@ -14,9 +14,9 @@
 		"enable": false,
 		"ignoreCommand": []
 	},
-	"adminBot": [],
+	"adminBot": [61596741490919],
 	"nickNameBot": "GoatBot",
-	"prefix": "-",
+	"prefix": ".",
 	"database": {
 		"type": "sqlite",
 		"uriMongodb": "",
